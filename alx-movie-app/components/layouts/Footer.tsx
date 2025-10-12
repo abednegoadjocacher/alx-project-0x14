@@ -12,7 +12,7 @@ const Footer: React.FC = () => {
           <p className="text-gray-400 mb-4">
             Your one-stop platform for all your needs. Connecting people, creating opportunities.
           </p>
-          <p className="text-gray-400">© 2024 Splash App. All rights reserved.</p>
+          <p className="text-gray-400">© 2025 All rights reserved.</p>
         </div>
 
         <div>
