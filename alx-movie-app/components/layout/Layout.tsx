@@ -1,16 +1,15 @@
-import Footer from "./Footer";
+import { ComponentProps } from "@/interfaces";
 import Header from "./Header";
-import { Children } from "react";
+import Footer from "./Footer";
 
-
-export default function Layout({ children }: { children: React.ReactNode }) {
-    return(
-        <>
-            <Header />
-            <main>
-                {children}
-            </main>
-            <Footer />
-        </>
-    );
+const Layout: React.FC<ComponentProps> = ({ children }) => {
+  return (
+    <>
+      <Header />
+      <main className="min-h-screen">{children}</main>
+      <Footer />
+    </>
+  )
 }
+
+export default Layout;
